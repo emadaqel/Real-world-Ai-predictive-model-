@@ -57,22 +57,4 @@ Future Forecasting: Generates predictions for future dates (e.g., the next 10 da
 Results: Aggregates and displays daily predicted sales for each department, along with total predicted sales for the forecast period.
 
 Getting Started
-
-To run this sales forecasting model, follow these steps:
-
-Prerequisites
-
-Ensure Python 3.x is installed.
-
-Installation
-
-1.
-Clone the repository:
-
-2.
-Install dependencies:
-
-Data
-
 The model requires a CSV file named last 5 years of transaction by department plus quantity.csv in the project root. It should contain transaction_day (DD/MM/YYYY), total_net_sales_per_department_per_day, and department_name.
-
